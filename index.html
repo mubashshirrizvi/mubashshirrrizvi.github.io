@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Market Price Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🌾 Market Price Tracker</h1>
+    <select id="language-select">
+      <option value="en">English</option>
+      <option value="hi">हिंदी</option>
+      <option value="mr">मराठी</option>
+    </select>
+    <button id="login-btn">Sign Up / Login</button>
+  </header>
+
+  <section class="content">
+    <div class="sidebar">
+      <h3 id="nearby">Nearby Mandi:</h3>
+      <select id="mandi">
+        <option>Local Mandi</option>
+        <option>Delhi</option>
+        <option>Pune</option>
+        <option>Lucknow</option>
+      </select>
+
+      <ul id="crop-list">
+        <li data-crop="Wheat">🌾 Wheat</li>
+        <li data-crop="Rice">🍚 Rice</li>
+        <li data-crop="Maize">🌽 Maize</li>
+        <li data-crop="Sugarcane">🍬 Sugarcane</li>
+        <li data-crop="Mustard">🌻 Mustard</li>
+      </ul>
+    </div>
+
+    <div class="main">
+      <h2 id="crop-title">Select a crop to view price trend</h2>
+      <canvas id="priceChart"></canvas>
+    </div>
+  </section>
+
+  <!-- Login / Signup Popup -->
+  <div id="login-popup" class="popup hidden">
+    <div class="popup-content">
+      <h3>Sign Up / Login</h3>
+      <input type="text" id="name" placeholder="Name" />
+      <input type="text" id="phone" placeholder="Phone / Email" />
+      <input type="password" id="password" placeholder="Password" />
+      <button id="create-account">Create Account</button>
+      <button id="close-popup">Close</button>
+      <p class="note">Demo only — data stored locally.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
